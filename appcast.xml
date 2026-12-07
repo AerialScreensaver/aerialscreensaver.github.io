@@ -3,6 +3,22 @@
     <channel>
         <title>Aerial</title>
         <item>
+            <title>4.2.0</title>
+            <pubDate>Mon, 07 Dec 2026 19:42:19 +0100</pubDate>
+            <sparkle:version>261207.1938</sparkle:version>
+            <sparkle:shortVersionString>4.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://aerialscreensaver.github.io/Aerial-4.2.0.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.2.0/Aerial-4.2.0.zip" length="12090522" type="application/octet-stream" sparkle:edSignature="SJaiOyaDA/YD1xOZ8OdYBGr40tcwkXEDY7BvdW+2dOj8Ec5wLDiubFqMrN4kIaxqp0cnjJ8v72gGyZfWsPdiDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.2.0/Aerial261207.1938-261119.1752.delta" sparkle:deltaFrom="261119.1752" length="2710610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KYozjl0R0KL7MZ1TimfHfVFBwLNEAYkussx9OsVJU25xNtwzblUdbdCK+JP53iOS/OwOkLmlXkgDCa3GdDsMCw=="/>
+                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.2.0/Aerial261207.1938-261110.1914.delta" sparkle:deltaFrom="261110.1914" length="2896954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QOF3/Y9KyIB6yRBm8CL6Iz4QM2FU23xbnXKhV0J3yqSDFg+Kzh6EepcB6qqcDAqWSSVjdIZZYYg4oD/myjriBA=="/>
+                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.2.0/Aerial261207.1938-261102.1701.delta" sparkle:deltaFrom="261102.1701" length="3042478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lL5OeRnTjIgX5nuxXlBGL51kZsi5+tetsj5/GrCTZtfQgcnSvLfh1lghyDz3ouiPFy5Q+W0GR9I2QS/XGvZyAw=="/>
+                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.2.0/Aerial261207.1938-261023.1813.delta" sparkle:deltaFrom="261023.1813" length="3222082" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w+Z15GHMxISdsimno+CPtYd5ctWShvi7GkHIhPOO0bD/Fz7qyt1g+a73VhdaUQYZWDWn4KsrTRHjaa4hJWzcAg=="/>
+                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.2.0/Aerial261207.1938-261016.1912.delta" sparkle:deltaFrom="261016.1912" length="3723982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WdMkzHbPVIxoKqxerSxyKfGKMjTTWc+B5h6aGLxzeK/Ix3DbDOUjtMgjG/C6WvJ61HKtelY/6jBDgorkw2PJDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>4.1.12</title>
             <pubDate>Thu, 19 Nov 2026 17:55:14 +0100</pubDate>
             <sparkle:version>261119.1752</sparkle:version>
@@ -32,22 +48,6 @@
                 <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.11/Aerial261110.1914-261016.1912.delta" sparkle:deltaFrom="261016.1912" length="2269910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AC2UHm+W0eXJpJUj6+719Ja7hDOZFJ0IQHk7QP1zVy5+eejky6KR+1uSz6i673UXFv8nmecX+oPbAguuR9BSDg=="/>
                 <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.11/Aerial261110.1914-261005.1831.delta" sparkle:deltaFrom="261005.1831" length="3066306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u1lds91+2e4yBeHX/IciBKXsSVTah5tlp9q3q94fKZ/VFeAWBZ4hoOcmXwWjqoCQSMasSvh7iD9XuNwE9gPMBQ=="/>
                 <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.11/Aerial261110.1914-261002.2055.delta" sparkle:deltaFrom="261002.2055" length="3143726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ihjZqaXJB/LiogiyKxwEnyV8I+iJEnUD8N3nPlzIe1Gb6KL1utjBBlbCTsL6UhSv9JSAv0xSkbsYWmh6APOIBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>4.1.10</title>
-            <pubDate>Mon, 02 Nov 2026 17:04:38 +0100</pubDate>
-            <sparkle:version>261102.1701</sparkle:version>
-            <sparkle:shortVersionString>4.1.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://aerialscreensaver.github.io/Aerial-4.1.10.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.10/Aerial-4.1.10.zip" length="11140552" type="application/octet-stream" sparkle:edSignature="fO3jjCisKBH/ljUZxR8lGvFPXzXJHuzg6pqS0LZO2lCk70T5c3muwUyFm5X0wsxxiprP+BHp57Y/JIw/cFKtAw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.10/Aerial261102.1701-261023.1813.delta" sparkle:deltaFrom="261023.1813" length="1369082" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tOMU53g2QALzc0FkV99GUdRNlJQz5omC3EZNm4SOnoHiFAYysawBhINUTAJs4eDJBhVz75fxzqLyuK9wfd6nAg=="/>
-                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.10/Aerial261102.1701-261016.1912.delta" sparkle:deltaFrom="261016.1912" length="2081474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="A4KGdFZCZLEvZoETMLx2Ssjxo/xne9rR8cxoPCRgQYEC0tWUN1Igte8VUZJ8S3LgALZCMiueHVB5EsD7/6fhDA=="/>
-                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.10/Aerial261102.1701-261005.1831.delta" sparkle:deltaFrom="261005.1831" length="2941282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="60GKq2WTCxRJnyJZODF9Qbx3Tnyv06X782csekHWVY8MD3fkNjbfgPG9xUqAs6VPrbfhIbthhA5mLx4GSq/RCw=="/>
-                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.10/Aerial261102.1701-261002.2055.delta" sparkle:deltaFrom="261002.2055" length="3016462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4qSx0W2uNcLJKO23OZmfQigHHs/IByoKlMsDEPJEYUlvBSuR1EyKMwKBXrlqrNWaCUccyoeoqkOQnapV9YfuAQ=="/>
-                <enclosure url="https://github.com/AerialScreensaver/Aerial/releases/download/v4.1.10/Aerial261102.1701-260928.1719.delta" sparkle:deltaFrom="260928.1719" length="3070482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0g0yKbxKpXMVl17uFF8rqth0FxlkvIeYC4TogyanQkbuHZS4bpiv90aNwgUGwD12b54RWYra6Vy1Kj9PB+U0Bw=="/>
             </sparkle:deltas>
         </item>
         <item>
